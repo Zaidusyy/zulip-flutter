@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../api/model/model.dart';
-import '../model/settings.dart';
 import 'compose_box.dart';
 import 'content.dart';
 import 'emoji_reaction.dart';
@@ -145,7 +144,7 @@ class DesignVariables extends ThemeExtension<DesignVariables> {
     bgCounterUnread: const Color(0xff666699).withValues(alpha: 0.15),
     bgMenuButtonActive: Colors.black.withValues(alpha: 0.05),
     bgMenuButtonSelected: Colors.white,
-    bgMessageRegular: const HSLColor.fromAHSL(1, 0, 0, 1).toColor(),
+    bgMessageRegular: const Color(0xff1d1d1d),
     bgTopBar: const Color(0xfff5f5f5),
     borderBar: Colors.black.withValues(alpha: 0.2),
     borderMenuButtonSelected: Colors.black.withValues(alpha: 0.2),
